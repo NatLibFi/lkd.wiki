@@ -1,0 +1,1 @@
+[BFFI Data Model](https://schema.finto.fi/bffi/)
