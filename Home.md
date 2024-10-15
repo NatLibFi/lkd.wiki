@@ -4,10 +4,13 @@ In this wiki we will describe the BFFI modeling principles, its differences with
 
 The target audience of this documentation is primarily library system administrators, library system providers and modellers. The model is available for viewing at https://schema.finto.fi/bffi/. We will publish version information and technical changes on [LKD Github](https://github.com/NatLibFi/lkd) and usage instructions in Finnish on the [LKD wiki](https://www.kiwi.fi/display/LKD/).
 
+## Contents of the Wiki
+
 * [[Finnish library bibliographic description rules and ecosystem]]
 * [[Adapting the BIBFRAME Data Model]]
 
-External sources
+## External resources
+
 * [Browse the BFFI Data Model](https://schema.finto.fi/bffi/)
 * [BIBFRAME 2 Ontology](https://id.loc.gov/ontologies/bibframe.html)
 * [RDA Registry](https://www.rdaregistry.info/)
