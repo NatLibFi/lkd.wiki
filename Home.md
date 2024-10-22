@@ -12,6 +12,7 @@ The target audience of this documentation is primarily library system administra
 
 * [[Finnish library bibliographic description rules and ecosystem]]
 * [[Adapting the BIBFRAME Data Model]]
+* [[BFFI modelling principles and decisions]]
 
 ## External resources
 
