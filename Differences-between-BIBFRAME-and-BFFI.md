@@ -11,3 +11,5 @@ Several of the bf:Work subclasses required a corresponding subclass for both wor
 We have mainly used identifiers and English labels in accordance with BIBFRAME. However, in some cases RDA takes priority. An example of this is the class bffi:Manifestation which is set as equivalent with the BIBFRAME class bf:Instance. Another example is bf:genreForm whose label in BIBFRAME is "Genre/form" while we went with the RDA version of "category of work".
 
 For the Finnish labels, we have mostly used labels from the RDA registry or from a corresponding field or subfield of the Finnish translation of the MARC format. We also plan to add Swedish labels at a later date.
+
+TO BE CONTINUED
