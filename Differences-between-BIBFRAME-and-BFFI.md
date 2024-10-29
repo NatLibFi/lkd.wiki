@@ -4,8 +4,7 @@ Arguably the most notable difference to the original BIBFRAME data model is that
 
 Several of the bf:Work subclasses required a corresponding subclass for both work and expression level. However, some of the subclasses are only present in one of them: Dataset, MixedMaterial, Kit, Object, StillImage and Multimedia are subclasses of bffi:Expression while Integrating and Manuscript are subclasses of bffi:Work only. (See Image 1)
 
-IMAGE 1
-
+![bffiWorkExpressionSubclasses](https://github.com/user-attachments/assets/22b2b15b-c920-4694-82d6-c7c6751362cb)
 
 # Differences in identifiers and labels
 
