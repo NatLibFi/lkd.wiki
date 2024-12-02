@@ -6,5 +6,5 @@
 
 Lists
 * [[List of BIBFRAME classes and properties not used in the Finnish BFFI data model]]
-* [[Classes and properties in the BFFI datamodel which are not in the BIBFRAME datamodel]]
+* [[List of classes and properties in the BFFI datamodel which are not in the BIBFRAME datamodel]]
 
