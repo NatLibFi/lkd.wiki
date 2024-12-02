@@ -15,12 +15,6 @@ We decided not to use the subclasses of [bf:Title](https://id.loc.gov/ontologies
 `bf:ParallelTitle`
 `bf:TransliteratedTitle`
 `bf:VariantTitle`
-`bf:AbbreviatedTitle`
-`bf:CollectiveTitle`
-`bf:KeyTitle`
-`bf:ParallelTitle`
-`bf:TransliteratedTitle`
-`bf:VariantTitle`
 
 Similarly we do not use the datatype property variantType since we use a controlled list of title types
 
