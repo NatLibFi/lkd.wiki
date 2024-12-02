@@ -118,24 +118,16 @@ The subclasses of bf:Identifier. There will be a corresponding list of identifie
 
 * All music classes and propertes related to MARC 048 field in the MARC2BIBFRAME conversion, which is not used in Finland. In the Finnish content description, the field 382 is used and it converts to values of [bffi:MusicMedium](https://schema.finto.fi/bffi/#MusicMedium) class.
 
-`bf:Ensemble` → replaced by bffi:ChoreographicMedium
+`bf:Ensemble`
+`bf:MusicEnsemble`
+`bf:MusicInstrument`
+`bf:MusicVoice`
 
-`bf:MusicEnsemble` → replaced by bffi:MusicMedium
-
-`bf:MusicInstrument` →  bffi:MusicMedium
-
-`bf:MusicVoice` →  bffi:MusicMedium
-
-`bf:ensemble` → bffi:musicMedium
-
-`bf:instrument` → bffi:musicMedium
-
-`bf:voice` → bffi:musicMedium
-
+`bf:ensemble`
+`bf:instrument`
+`bf:voice`
 `bf:ensembleType`
-
 `bf:instrumentalType`
-
 `bf:voiceType`
 
 ## Note types
@@ -162,9 +154,11 @@ Inverse properties are not used in content description
 `bf:baseMaterialOf`
 
 ## Miscellaneous
+Provision activity statment is replaced by more exact properties, e.g., bffi:publicationStatement. The corresponding MARC field of Review is not used in Finland. 
 
-`bf:provisionActivityStatement `- replaced by more exact properties, e.g., bffi:publicationStatement.
+`bf:Review`
 
-`bf:review` - the corresponding MARC field is not used in Finland
+`bf:review`
+`bf:provisionActivityStatement`
+ 
 
-`bf:Review`- the corresponding MARC field is not used in Finland
