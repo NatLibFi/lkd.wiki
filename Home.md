@@ -17,6 +17,7 @@ The target audience of this documentation is primarily library system administra
 
 Lists
 * [[List of BIBFRAME classes and properties not used in the Finnish BFFI data model]]
+* [[List of classes and properties in the BFFI datamodel which are not in the BIBFRAME datamodel]]
 
 ## External resources
 
