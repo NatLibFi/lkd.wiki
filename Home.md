@@ -15,6 +15,9 @@ The target audience of this documentation is primarily library system administra
 * [[BFFI modelling principles and decisions]]
 * [[Differences between BIBFRAME and BFFI]]
 
+Lists
+* [[List of BIBFRAME classes and properties not used in the Finnish BFFI data model]]
+
 ## External resources
 
 * [Browse the BFFI Data Model](https://schema.finto.fi/bffi/)
