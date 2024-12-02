@@ -3,6 +3,8 @@
 * [[Adapting the BIBFRAME Data Model]]
 * [[BFFI modelling principles and decisions]]
 * [[Differences between BIBFRAME and BFFI]]
-* Lists
-   * [[List of BIBFRAME classes and properties not used in the Finnish BFFI data model]]
+
+Lists
+* [[List of BIBFRAME classes and properties not used in the Finnish BFFI data model]]
+* [[Classes and properties in the BFFI datamodel which are not in the BIBFRAME datamodel]]
 
