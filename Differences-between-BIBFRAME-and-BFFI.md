@@ -12,4 +12,22 @@ We have mainly used identifiers and English labels in accordance with BIBFRAME. 
 
 For the Finnish labels, we have mostly used labels from the RDA registry or from a corresponding field or subfield of the Finnish translation of the MARC format. We also plan to add Swedish labels at a later date.
 
+# Changes in the Model Structure 
+
+## BIBFRAME classes and properties not included in BFFI
+
+Our implementation does not include some of the properties and classes of BIBFRAME due to various reasons.
+
+BFFI follows the new relationship model of BIBFRAME so that the types of relationships (value vocabulary for bffi:Relationship) are taken from the Metadata Thesaurus. For this reason, the subproperties of bffi:relatedTo are omitted.
+
+We omit the subclasses of[ bf:Identifier ](https://id.loc.gov/ontologies/bibframe.html#c_Identifier)due to using of a controlled vocabulary from our Metadata Thesaurus. Likewise, we do not include the subclasses of [bf:Title](https://id.loc.gov/ontologies/bibframe.html#c_Title) for the same reason. We also left out some properties and classes associated with MARC fields that are not used in Finnish cataloguing. For a full list of omitted classes and subclasses, see "[List of BIBFRAME classes and prperties not used in the Finnish BFFI data model](https://github.com/NatLibFi/lkd/wiki/List-of-BIBFRAME-classes-and-properties-not-used-in-the-Finnish-BFFI-data-model)"  (kts. lähde [BFFI mallista poistettuja BIBFRAME ja BFCL entiteettejä](https://workgroups.helsinki.fi/pages/viewpage.action?pageId=357964179) )
+
+## New classes and properties that were added
+
+We added several classes and properties to our data model. Almost all of these are directly based on RDA with a couple of additions that have to do with Finnish cataloguing conventions. These are listed separately here:  [List of classes and properties in the BFFI datamodel which are not in the BIBFRAME datamodel](https://github.com/NatLibFi/lkd/wiki/List-of-classes-and-properties-in-the-BFFI-datamodel-which-are-not-in-the-BIBFRAME-datamodel)
+
+# Aggregates
+
+We have modelled the RDA aggregates as faithfully as possible to a BIBFRAME based model. An aggregate in RDA is a manifestation that embodies multiple expressions, e.g., a monograph with supporting content such as illustrations or an index, a monograph with multiple short stories by different authors, or a series of publications. An aggregating work is the plan to arrange several expressions of one or more works and embody them in a single manifestation and an aggregating expression is the realization of the aggregating work. This was a relatively simple addition requiring only two new classes, namely bffi:AggregatingWork and bffi:AggregatingExpression, as well as two new properties in the form of bffi:aggregates and bffi:aggregatedBy, linking the aggregating expression to the individual expressions and vice versa.
+
 TO BE CONTINUED
