@@ -142,6 +142,7 @@ Two properties that are related to those deprecated from Official RDA
 
 Inverse properties are not used in content description
 
+`bf:agentOf`
 `bf:contributionOf`
 `bf:materiaOf`
 `bf:appliedMaterialOf `
