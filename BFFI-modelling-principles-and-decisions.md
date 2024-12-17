@@ -22,7 +22,7 @@ We have used OWL and RDFS mapping properties as well as made our own set of mapp
 
 ## Value vocabularies
 
-The Finnish  [Metadata Thesaurus](https://www.kansalliskirjasto.fi/en/services/metadata-thesaurus) (URN:NBN:fi:au:mts:) will be used as a base for controlled lists of values for many properties. Main sources for the value vocabularies are the [RDA Value Vocabularies](https://www.rdaregistry.info/termList/) and the vocabularies in the [Library of Congress Linked Data Service](https://id.loc.gov/), the latter especially for various values lists used in the MARC format.
+The Finnish  [Metadata Thesaurus](https://www.kansalliskirjasto.fi/en/services/metadata-thesaurus) (URN:NBN:fi:au:mts:) will be used as a base for controlled lists of values for many properties. Most of the value vocabularies in the Metadata Thesaurus are based on the [RDA Value Vocabularies](https://www.rdaregistry.info/termList/) and the vocabularies in the [Library of Congress Linked Data Service](https://id.loc.gov/), the latter especially for various values lists used in the MARC format.
 
 We have used bffi-meta:relatedValueVocabulary for mapping a Class to a value vocabulary in the Metadata Thesaurus containing the instances of said class.
 
