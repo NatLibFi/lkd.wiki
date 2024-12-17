@@ -1,3 +1,5 @@
+This section of the Wiki aims to detail the various differences between BFFI and BIBFRAME.
+
 # Separating Expressions from Works
 
 Arguably the most notable difference to the original BIBFRAME data model is that BFFI adheres to the WEMI model employed by RDA content description rules. Accordingly, we have split bf:Work into two disjoint classes bffi:Work and bffi:Expression. This also required the division of subclasses and properties of bf:Work similarly. In our initial testing, the approach seems robust and the conversion back to regular BIBFRAME is simple.
@@ -26,8 +28,24 @@ We omit the subclasses of[ bf:Identifier ](https://id.loc.gov/ontologies/bibfram
 
 We added several classes and properties to our data model. Almost all of these are directly based on RDA with a couple of additions that have to do with Finnish cataloguing conventions. These are listed separately here:  [List of classes and properties in the BFFI datamodel which are not in the BIBFRAME datamodel](https://github.com/NatLibFi/lkd/wiki/List-of-classes-and-properties-in-the-BFFI-datamodel-which-are-not-in-the-BIBFRAME-datamodel)
 
+## Domains and ranges
+
+BIBFRAME does not define domains and ranges for many properties opting to instead use "Suggested use - With Work or Instance" in the comment. Since we have a more strictly defined use case of catering to Finnish cataloguing, we decided to have explicit domain and range definitions for all properties.
+
+# Titles in BFFI
+
+BIBFRAME has six subclasses of [bf:Title](https://id.loc.gov/ontologies/bibframe.html#c_Title). Additionally, [bf:variantType](https://id.loc.gov/ontologies/bibframe.html#p_variantType) allows for more variants to be defined as needed. In order to comply more closely with RDA, we chose to modify the BIBFRAME approach for titles slightly.
+
+In the BFFI model, we have only [bffi:Title](https://schema.finto.fi/bffi/#Title) whose instances are located in four value vocabularies based on RDA properties for titles, e.g., "preferred title for work" or "variant title for manifestation". We also have the property [bffi:titleNote](https://schema.finto.fi/bffi/#titleNote) for additional remarks that takes its values from MTS as a note on title, e.g., "cover title". Properties such as bffi:mainTitle, bffi:subtitle, bffi:partNumber and bffi:partName work the same as the corresponding properties in BIBFRAME.
+
+For a more complete description on title in BFFI, see (UNDER CONSTRUCTION).
+
 # Aggregates
 
 We have modelled the RDA aggregates as faithfully as possible to a BIBFRAME based model. An aggregate in RDA is a manifestation that embodies multiple expressions, e.g., a monograph with supporting content such as illustrations or an index, a monograph with multiple short stories by different authors, or a series of publications. An aggregating work is the plan to arrange several expressions of one or more works and embody them in a single manifestation and an aggregating expression is the realization of the aggregating work. This was a relatively simple addition requiring only two new classes, namely bffi:AggregatingWork and bffi:AggregatingExpression, as well as two new properties in the form of bffi:aggregates and bffi:aggregatedBy, linking the aggregating expression to the individual expressions and vice versa.
 
-TO BE CONTINUED
+# Music in BFFI
+
+Due to the cataloguing conventions in Finland, we left out bf:Ensemble, bf:Instrument, bf:Voice etc. and their related properties from the BFFI data model opting to use bffi:MusicMedium instead.
+
+For a more complete description on music in BFFI, see (UNDER CONSTRUCTION).
