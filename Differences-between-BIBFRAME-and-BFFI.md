@@ -38,7 +38,7 @@ BIBFRAME has six subclasses of [bf:Title](https://id.loc.gov/ontologies/bibframe
 
 In the BFFI model, we have only [bffi:Title](https://schema.finto.fi/bffi/#Title) whose instances are located in four value vocabularies based on RDA properties for titles, e.g., "preferred title for work" or "variant title for manifestation". We also have the property [bffi:titleNote](https://schema.finto.fi/bffi/#titleNote) for additional remarks that takes its values from MTS as a note on title, e.g., "cover title". Properties such as bffi:mainTitle, bffi:subtitle, bffi:partNumber and bffi:partName work the same as the corresponding properties in BIBFRAME.
 
-For a more complete description on title in BFFI, see (UNDER CONSTRUCTION).
+For a more complete description on title in BFFI, see [[Titles in BFFI]].
 
 # Aggregates
 
