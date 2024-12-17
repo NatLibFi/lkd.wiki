@@ -24,6 +24,8 @@ We have used OWL and RDFS mapping properties as well as made our own set of mapp
 
 The Finnish  [Metadata Thesaurus](https://www.kansalliskirjasto.fi/en/services/metadata-thesaurus) (URN:NBN:fi:au:mts:) will be used as a base for controlled lists of values for many properties. Main sources for the value vocabularies are the [RDA Value Vocabularies](https://www.rdaregistry.info/termList/) and the vocabularies in the [Library of Congress Linked Data Service](https://id.loc.gov/), the latter especially for various values lists used in the MARC format.
 
+We have used bffi-meta:relatedValueVocabulary for mapping a Class to a value vocabulary in the Metadata Thesaurus containing the instances of said class.
+
 ## Deprecation
 
 If BFFI classes or properties need to be removed from the data model, the original entity will be kept in the model, but its status will be marked with owl:deprecated "true"^^xsd:boolean. A skos:ChangeNote will be added with the string value "Deprecated". An explanation may be added in parentheses. When removing an entity, all triples where this is the predicate or object, also are checked and corrected or removed as needed. When appropriate, the property [dct:isReplacedBy](https://workgroups.helsinki.fi/(http:/purl.org/dc/terms/isReplacedBy) may be added to show a replacing resource. The labels will be kept but all other properties will be removed. 
