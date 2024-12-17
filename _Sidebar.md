@@ -3,6 +3,7 @@
 * [[Adapting the BIBFRAME Data Model]]
 * [[BFFI modelling principles and decisions]]
 * [[Differences between BIBFRAME and BFFI]]
+  * [[Titles in BFFI]]
 * [[Mappings to other models]]
 
 Lists
