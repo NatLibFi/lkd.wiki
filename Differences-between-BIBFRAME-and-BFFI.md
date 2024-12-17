@@ -32,7 +32,7 @@ We added several classes and properties to our data model. Almost all of these a
 
 BIBFRAME does not define domains and ranges for many properties opting to instead use "Suggested use - With Work or Instance" in the comment. Since we have a more strictly defined use case of catering to Finnish cataloguing, we decided to have explicit domain and range definitions for all properties.
 
-# Titles in BFFI
+# Handling titles
 
 BIBFRAME has six subclasses of [bf:Title](https://id.loc.gov/ontologies/bibframe.html#c_Title). Additionally, [bf:variantType](https://id.loc.gov/ontologies/bibframe.html#p_variantType) allows for more variants to be defined as needed. In order to comply more closely with RDA, we chose to modify the BIBFRAME approach for titles slightly.
 
@@ -44,7 +44,9 @@ For a more complete description on title in BFFI, see (UNDER CONSTRUCTION).
 
 We have modelled the RDA aggregates as faithfully as possible to a BIBFRAME based model. An aggregate in RDA is a manifestation that embodies multiple expressions, e.g., a monograph with supporting content such as illustrations or an index, a monograph with multiple short stories by different authors, or a series of publications. An aggregating work is the plan to arrange several expressions of one or more works and embody them in a single manifestation and an aggregating expression is the realization of the aggregating work. This was a relatively simple addition requiring only two new classes, namely bffi:AggregatingWork and bffi:AggregatingExpression, as well as two new properties in the form of bffi:aggregates and bffi:aggregatedBy, linking the aggregating expression to the individual expressions and vice versa.
 
-# Music in BFFI
+BIBFRAME uses bf:Hub for somewhat similar purposes. Due to some differences in implementation we decided to omit bf:Hub from BFFI.
+
+# Music content
 
 Due to the cataloguing conventions in Finland, we left out bf:Ensemble, bf:Instrument, bf:Voice etc. and their related properties from the BFFI data model opting to use bffi:MusicMedium instead.
 
