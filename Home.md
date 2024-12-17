@@ -14,6 +14,7 @@ The target audience of this documentation is primarily library system administra
 * [[Adapting the BIBFRAME Data Model]]
 * [[BFFI modelling principles and decisions]]
 * [[Differences between BIBFRAME and BFFI]]
+* [[Mappings to other models]]
 
 Lists
 * [[List of BIBFRAME classes and properties not used in the Finnish BFFI data model]]
