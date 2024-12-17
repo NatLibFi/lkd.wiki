@@ -50,8 +50,8 @@ Examples of values:
 
 bffi:TitleSource is a subclass of bffi:Source. This source is used only for the "Title proper" of a manifestation. 
 
-A value vocabulary for this class will be available in the Metadata Thesaurus as  "Note on the source of title proper" ([mts:m1685](http://urn.fi/URN:NBN:fi:au:mts:m1685). The values are national RDA-terms.
+A value vocabulary for this class will be available in the Metadata Thesaurus as  "Note on the source of title proper" ([mts:m1685](http://urn.fi/URN:NBN:fi:au:mts:m1685). The values are local RDA-terms.
 
 Examples
-* Title from cover  (a skos:Concept, bffi:TitleSource) - (mts:m1529) This is a National RDA concept.
+* Title from cover  (a skos:Concept, bffi:TitleSource) - (mts:m1529) This is a local RDA concept.
 * Title form record  (mts:m998)
