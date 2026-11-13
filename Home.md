@@ -20,5 +20,5 @@ Lists
 ## External resources
 
 * [Browse the BFFI Data Model](https://schema.finto.fi/bffi/)
-* [BIBFRAME 2 Ontology](https://id.loc.gov/ontologies/bibframe.html)
+* [BIBFRAME Ontology](https://id.loc.gov/ontologies/bibframe.html)
 * [RDA Registry](https://www.rdaregistry.info/)
